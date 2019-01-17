@@ -3,3 +3,6 @@ Idag så har jag skapt lådor och lagt till en struktur som de följer. Jag har 
 
 -10/1/2019
 Idag så har jag skapat en dropdown meny och lagt in länkar i den.
+
+- 17/1/2019
+Jag har skapat en searchbar och givit den en liten animation.
