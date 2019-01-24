@@ -6,3 +6,6 @@ Idag så har jag skapat en dropdown meny och lagt in länkar i den.
 
 - 17/1/2019
 Jag har skapat en searchbar och givit den en liten animation.
+
+-24/1/2019
+Idag har jag lag till ett grid på mina lådor där där jag la in en bild i den övre delen av griddet och text i den undre.
